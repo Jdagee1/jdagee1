@@ -20,7 +20,13 @@ scikit-learn
 
 ## Featured Projects
 
-Coming Soon
+### [Executive Retail Analytics](https://github.com/Jdagee1/executive-retail-analytics)
+
+End-to-end business analytics project that turns messy retail transactions into executive KPIs, data-quality controls, SQL analysis, a discount-policy scenario, a three-month forecast, and a decision-ready dashboard.
+
+**Business result:** The analysis identified a pricing action with an estimated **$69,958.60 profit opportunity** while preserving a transparent, reproducible audit trail.
+
+**Stack:** Python · pandas · SQL · SQLite · forecasting · scenario analysis · data visualization · automated testing
 
 ## Contact
 
